@@ -18,6 +18,7 @@ This application allows users to:
 
 ### Frontend
 - **React 19**: A JavaScript library for building user interfaces
+- **TypeScript**: A strongly typed programming language that builds on JavaScript
 - **Material UI 7**: A popular React UI framework implementing Google's Material Design
 - **esbuild**: A JavaScript bundler used to compile and package the frontend code
 
@@ -47,13 +48,14 @@ The Rails application follows the standard MVC architecture:
 
 The React application is organized in the `app/javascript/` directory:
 
-- **Entry Point** (`app/javascript/application.js`): Initializes the React application
+- **Entry Point** (`app/javascript/application.ts`): Initializes the React application
 - **Components** (`app/javascript/components/`): React components that make up the UI
-  - `App.jsx`: The main component that manages routing and state
-  - `Header.jsx`: The application header with navigation
-  - `LeagueList.jsx`: Displays all leagues
-  - `ClubList.jsx`: Displays clubs within a selected league
-  - `ClubDetails.jsx`: Shows detailed information about a selected club
+  - `App.tsx`: The main component that manages routing and state
+  - `Header.tsx`: The application header with navigation
+  - `LeagueList.tsx`: Displays all leagues
+  - `ClubList.tsx`: Displays clubs within a selected league
+  - `ClubDetails.tsx`: Shows detailed information about a selected club
+- **Types** (`app/javascript/types.ts`): TypeScript type definitions for the application
 
 ## API Endpoints
 
